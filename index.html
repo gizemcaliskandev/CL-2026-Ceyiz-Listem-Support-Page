@@ -2,144 +2,162 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
 
-    <title>Çeyiz Listem | Resmî Destek Merkezi</title>
+  <title>Çeyiz Listem & Bütçe Takibim | Destek</title>
 
-    <meta name="description" content="Çeyiz Listem & Bütçe Takibim uygulamasının resmî destek sayfası. Sorularınız, önerileriniz ve destek talepleriniz için bize ulaşın.">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #fff;
+      color: #1d1d1f;
+      font-family: -apple-system, BlinkMacSystemFont,
+        "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
 
-        body {
-            margin: 0;
-            padding: 40px 20px;
-            font-family: Arial, sans-serif;
-            background: #fff7f7;
-            color: #493b3b;
-            line-height: 1.7;
-        }
+    header {
+      width: 100%;
+      padding: 28px 7%;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.2px;
+      color: #333336;
+    }
 
-        .container {
-            max-width: 650px;
-            margin: 50px auto;
-            padding: 40px 25px;
-            background: #ffffff;
-            border-radius: 20px;
-            box-shadow: 0 5px 25px rgba(0,0,0,0.06);
-            text-align: center;
-        }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 50px 24px 100px;
+    }
 
-        .logo {
-            font-size: 48px;
-            margin-bottom: 10px;
-        }
+    .heart {
+      color: #d99aa8;
+      font-size: 36px;
+      font-weight: 300;
+      margin-bottom: 28px;
+    }
 
-        h1 {
-            color: #b76e79;
-            margin-bottom: 5px;
-        }
+    .eyebrow {
+      color: #86868b;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
 
-        h2 {
-            font-size: 21px;
-            color: #76545a;
-            margin-top: 10px;
-        }
+    h1 {
+      font-size: clamp(32px, 6vw, 48px);
+      line-height: 1.12;
+      letter-spacing: -2px;
+      font-weight: 600;
+      margin: 0;
+    }
 
-        p {
-            font-size: 16px;
-        }
+    .description {
+      max-width: 390px;
+      color: #86868b;
+      font-size: 16px;
+      line-height: 1.7;
+      margin: 22px 0 38px;
+    }
 
-        .support-button {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 13px 25px;
-            background: #b76e79;
-            color: white;
-            text-decoration: none;
-            border-radius: 30px;
-            font-weight: bold;
-        }
+    .contact-card {
+      width: 100%;
+      max-width: 410px;
+      padding: 25px 22px;
+      border: 1px solid #f0f0f2;
+      border-radius: 18px;
+      background: #fff;
+    }
 
-        .support-button:hover {
-            background: #9e5965;
-        }
+    .contact-label {
+      color: #86868b;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
 
-        .info {
-            margin-top: 30px;
-            padding: 20px;
-            background: #fff3f3;
-            border-radius: 12px;
-        }
+    .email {
+      color: #0071e3;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      overflow-wrap: anywhere;
+    }
 
-        .email {
-            color: #a85e6a;
-            font-weight: bold;
-            overflow-wrap: anywhere;
-        }
+    .email:hover {
+      text-decoration: underline;
+    }
 
-        footer {
-            margin-top: 35px;
-            font-size: 13px;
-            color: #998888;
-        }
-    </style>
+    footer {
+      padding: 24px;
+      text-align: center;
+      color: #a1a1a6;
+      font-size: 12px;
+    }
+
+    @media (max-width: 480px) {
+      header {
+        padding: 24px;
+      }
+
+      h1 {
+        letter-spacing: -1.5px;
+      }
+
+      .description {
+        font-size: 15px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-    <main class="container">
+  <header>
+    Çeyiz Listem
+  </header>
 
-        <div class="logo">💗</div>
+  <main>
+    <div class="heart">♡</div>
 
-        <h1>Çeyiz Listem</h1>
+    <div class="eyebrow">Yardım ve Destek</div>
 
-        <h2>Resmî Destek Merkezi</h2>
+    <h1>Size yardımcı<br>olmak için buradayız.</h1>
 
-        <p>
-            Çeyiz Listem & Bütçe Takibim uygulamasına hoş geldiniz!
-        </p>
+    <p class="description">
+      Uygulamamızla ilgili sorularınız, önerileriniz
+      veya karşılaştığınız sorunlar için bize dilediğiniz
+      zaman ulaşabilirsiniz.
+    </p>
 
-        <p>
-            Çeyiz hazırlığınızı kolaylaştırmak, alışveriş listenizi
-            düzenlemek ve bütçenizi takip etmek için buradayız.
-        </p>
+    <div class="contact-card">
+      <div class="contact-label">Bizimle iletişime geçin</div>
 
-        <div class="info">
-            <h2>Size Nasıl Yardımcı Olabiliriz?</h2>
+      <a
+        class="email"
+        href="mailto:gizemcaliskan.dev+CL-2026@gmail.com?subject=%5BCL-2026%5D%20Destek%20Talebi"
+      >
+        gizemcaliskan.dev+CL-2026@gmail.com
+      </a>
+    </div>
+  </main>
 
-            <p>
-                Uygulamamızla ilgili yaşadığınız sorunları,
-                sorularınızı veya önerilerinizi bize iletebilirsiniz.
-            </p>
-
-            <a
-                class="support-button"
-                href="mailto:gizemcaliskan.dev@gmail.com?subject=CL-2026-Ceyiz-Listem%20-%20Destek"
-            >
-                Destek Ekibine E-posta Gönder
-            </a>
-
-            <p>
-                <strong>E-posta:</strong><br>
-                <a
-                    class="email"
-                    href="mailto:gizemcaliskan.dev@gmail.com?subject=CL-2026-Ceyiz-Listem%20-%20Destek"
-                >
-                    gizemcaliskan.dev@gmail.com
-                </a>
-            </p>
-        </div>
-
-        <footer>
-            <p>CL-2026-Ceyiz-Listem</p>
-            <p>© 2026 Çeyiz Listem. Tüm hakları saklıdır.</p>
-        </footer>
-
-    </main>
+  <footer>
+    © 2026 Çeyiz Listem & Bütçe Takibim
+  </footer>
 
 </body>
 </html>
